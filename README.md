@@ -1,0 +1,26 @@
+# CWRK43 Tools — official website
+
+[فارسی](README.fa.md)
+
+The official home of seven free, bilingual (English/Persian), private tools:
+DocShield, PriceMemory, ExpiryGuard, DoseMate, TextMend, OSINT Workbench
+(web apps that run on your device) and SecretScan (a Rust desktop program).
+
+The site explains each tool in plain language with a complete step-by-step
+guide written for people with no technical knowledge: what it is, how to
+use it, a real-life example, safety notes, and common questions.
+
+## Run locally
+Open `index.html` in a browser, or serve the folder with any static server.
+No build step, no framework, no dependencies.
+
+## Test
+`node tests/logic.test.js` — checks bilingual completeness of every guide,
+internal anchors, accessibility basics, manifest/icons, and that the
+service worker only deletes its own caches.
+
+## Privacy
+No analytics, no ads, no trackers, no account. The site is an installable
+PWA and works offline after the first load.
+
+MIT license.
