@@ -13,7 +13,7 @@ const sandbox={};
 new Function('sandbox', dataPart+';sandbox.UI=UI;sandbox.NEEDS=NEEDS;sandbox.TOOLS=TOOLS;')(sandbox);
 const {UI,NEEDS,TOOLS}=sandbox;
 
-ok('seven tools, unique ids',()=>{assert.strictEqual(TOOLS.length,7);assert.strictEqual(new Set(TOOLS.map(t=>t.id)).size,7);});
+ok('nine tools, unique ids',()=>{assert.strictEqual(TOOLS.length,9);assert.strictEqual(new Set(TOOLS.map(t=>t.id)).size,9);});
 ok('every tool url is https cwrk43',()=>{for(const t of TOOLS){assert.ok(t.url.startsWith('https://'),t.id);assert.ok(t.url.toLowerCase().includes('cwrk43'),t.id);}});
 ok('UI keys match EN/FA',()=>{assert.deepStrictEqual(Object.keys(UI.en).sort(),Object.keys(UI.fa).sort());});
 ok('every data-i18n key exists in both languages',()=>{
@@ -33,7 +33,7 @@ ok('each tool guide complete in both languages',()=>{
 });
 ok('needs point at real tools, bilingual',()=>{
   const ids=new Set(TOOLS.map(t=>t.id));
-  assert.strictEqual(NEEDS.length,7);
+  assert.strictEqual(NEEDS.length,9);
   for(const nd of NEEDS){assert.ok(ids.has(nd.tool));assert.ok(nd.en[0]&&nd.fa[0]);}
 });
 ok('persian content actually contains persian script',()=>{
@@ -80,3 +80,10 @@ ok('secretscan guide covers real first run',()=>{
   assert.ok(sc.en.steps.join(' ').includes('SmartScreen'));
 });
 console.log(n+' tests passed');
+
+ok('studio and linklens guides honest',()=>{
+  const st=TOOLS.find(t=>t.id==='secretscan-studio'), ll=TOOLS.find(t=>t.id==='linklens');
+  assert.ok(st&&ll); assert.strictEqual(ll.url,'https://cwrk43.github.io/linklens/');
+  for(const l of ['en','fa']){assert.ok(st[l].safety.length>50);assert.ok(ll[l].safety.length>50);}
+  assert.ok(!/seven|Seven/.test(app+html));
+});
