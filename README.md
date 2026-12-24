@@ -5,11 +5,12 @@
 
 [فارسی](README.fa.md)
 
-The official home of nine free, bilingual (English/Persian), private tools:
-DocShield, PriceMemory, ExpiryGuard, DoseMate, TextMend, OSINT Workbench and
-LinkLens (web apps that run on your device), SecretScan (a Rust command-line
-program) and SecretScan Studio (its graphical Rust/Tauri edition); LinkLens
-also has a graphical desktop edition.
+The official home of eleven free, bilingual (English/Persian), private tools:
+DocShield, PriceMemory, ExpiryGuard, DoseMate, TextMend, OSINT Workbench,
+LinkLens, FileVault and Chess Engine (web apps that run on your device),
+SecretScan (a Rust command-line program) and SecretScan Studio (its graphical
+Rust/Tauri edition); LinkLens, FileVault and Chess Engine also have graphical
+desktop editions.
 
 The site explains each tool in plain language with a complete step-by-step
 guide written for people with no technical knowledge: what it is, how to

@@ -5,11 +5,11 @@
 
 [English](README.md)
 
-خانه‌ی رسمی نه ابزار رایگان، دوزبانه (فارسی/انگلیسی) و خصوصی:
-DocShield، PriceMemory، ExpiryGuard، DoseMate، TextMend، OSINT Workbench و
-LinkLens (ابزارهای وب روی دستگاه شما)، SecretScan (برنامه‌ی خط فرمان Rust) و
-SecretScan Studio (نسخه‌ی گرافیکی Rust/Tauri آن)؛ LinkLens نسخه‌ی گرافیکی
-رایانه هم دارد.
+خانه‌ی رسمی یازده ابزار رایگان، دوزبانه (فارسی/انگلیسی) و خصوصی:
+DocShield، PriceMemory، ExpiryGuard، DoseMate، TextMend، OSINT Workbench،
+LinkLens، FileVault و Chess Engine (ابزارهای وب روی دستگاه شما)، SecretScan
+(برنامه‌ی خط فرمان Rust) و SecretScan Studio (نسخه‌ی گرافیکی Rust/Tauri آن)؛
+LinkLens و FileVault و Chess Engine نسخه‌ی گرافیکی رایانه هم دارند.
 
 سایت هر ابزار را به زبان ساده با آموزش کامل قدم‌به‌قدم برای انسان بدون
 دانش فنی توضیح می‌دهد: چیست، چطور استفاده شود، مثال واقعی، نکته‌های

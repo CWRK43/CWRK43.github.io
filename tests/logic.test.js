@@ -13,7 +13,7 @@ const sandbox={};
 new Function('sandbox', dataPart+';sandbox.UI=UI;sandbox.NEEDS=NEEDS;sandbox.TOOLS=TOOLS;')(sandbox);
 const {UI,NEEDS,TOOLS}=sandbox;
 
-ok('nine tools, unique ids',()=>{assert.strictEqual(TOOLS.length,9);assert.strictEqual(new Set(TOOLS.map(t=>t.id)).size,9);});
+ok('eleven tools, unique ids',()=>{assert.strictEqual(TOOLS.length,11);assert.strictEqual(new Set(TOOLS.map(t=>t.id)).size,11);});
 ok('every tool url is https cwrk43',()=>{for(const t of TOOLS){assert.ok(t.url.startsWith('https://'),t.id);assert.ok(t.url.toLowerCase().includes('cwrk43'),t.id);}});
 ok('UI keys match EN/FA',()=>{assert.deepStrictEqual(Object.keys(UI.en).sort(),Object.keys(UI.fa).sort());});
 ok('every data-i18n key exists in both languages',()=>{
@@ -33,7 +33,7 @@ ok('each tool guide complete in both languages',()=>{
 });
 ok('needs point at real tools, bilingual',()=>{
   const ids=new Set(TOOLS.map(t=>t.id));
-  assert.strictEqual(NEEDS.length,9);
+  assert.strictEqual(NEEDS.length,11);
   for(const nd of NEEDS){assert.ok(ids.has(nd.tool));assert.ok(nd.en[0]&&nd.fa[0]);}
 });
 ok('persian content actually contains persian script',()=>{
@@ -86,4 +86,22 @@ ok('studio and linklens guides honest',()=>{
   assert.ok(st&&ll); assert.strictEqual(ll.url,'https://cwrk43.github.io/linklens/');
   for(const l of ['en','fa']){assert.ok(st[l].safety.length>50);assert.ok(ll[l].safety.length>50);}
   assert.ok(!/seven|Seven/.test(app+html));
+});
+ok('filevault and chess guides honest, count eleven everywhere',()=>{
+  const fv=TOOLS.find(t=>t.id==='filevault'), ch=TOOLS.find(t=>t.id==='chess-engine');
+  assert.ok(fv&&ch);
+  assert.strictEqual(fv.url,'https://cwrk43.github.io/filevault/');
+  assert.strictEqual(ch.url,'https://cwrk43.github.io/chess-engine/');
+  for(const l of ['en','fa']){
+    assert.ok(fv[l].safety.length>50&&ch[l].safety.length>50);
+    assert.ok(fv[l].steps.join(' ').includes('.fvlt'));
+    assert.ok(ch[l].steps.join(' ').includes('PGN'));
+  }
+  assert.ok(/gone forever/.test(fv.en.safety));
+  assert.ok(/unsigned/.test(fv.en.safety)&&/unsigned/.test(ch.en.safety));
+  assert.ok(/Beginner/.test(ch.en.what)&&/Master/.test(ch.en.what));
+  const manifest=fs.readFileSync(path.join(root,'manifest.webmanifest'),'utf8');
+  assert.ok(!/\bnine\b/i.test(app+html+manifest));
+  assert.ok(!app.includes('نه ابزار'));
+  assert.ok(sw.includes('cwrk43site-v3'));
 });

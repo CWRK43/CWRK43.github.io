@@ -88,5 +88,5 @@ code{background:#0a0f22;border:1px solid var(--line);border-radius:8px;padding:.
 .faq summary::after{content:"▾";margin-inline-start:auto;color:var(--accent)}
 .faq details[open ] summary::after{content:"▴"}
 .tint-docshield{background:#23357a}.tint-pricememory{background:#3a2a12}.tint-expiryguard{background:#123a2a}
-.tint-dosemate{background:#3a1230}.tint-textmend{background:#2a2a12}.tint-osint{background:#122a3a}.tint-secretscan{background:#3a1a12}.tint-secretscan-studio{background:#3a1a12}.tint-linklens{background:#12303a}
+.tint-dosemate{background:#3a1230}.tint-textmend{background:#2a2a12}.tint-osint{background:#122a3a}.tint-secretscan{background:#3a1a12}.tint-secretscan-studio{background:#3a1a12}.tint-linklens{background:#12303a}.tint-filevault{background:#1a2a3a}.tint-chess-engine{background:#2a1a2e}
 @media print{.topbar,.hero-actions,.tool-actions{display:none}.guide{break-inside:avoid}}
