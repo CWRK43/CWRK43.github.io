@@ -103,5 +103,5 @@ ok('filevault and chess guides honest, count eleven everywhere',()=>{
   const manifest=fs.readFileSync(path.join(root,'manifest.webmanifest'),'utf8');
   assert.ok(!/\bnine\b/i.test(app+html+manifest));
   assert.ok(!app.includes('نه ابزار'));
-  assert.ok(sw.includes('cwrk43site-v3'));
+  assert.ok(sw.includes('cwrk43site-v4'));
 });

@@ -1,9 +1,19 @@
-# ابزارهای CWRK43 — وب‌سایت رسمی
+<div align="center">
 
+# ✦ ابزارهای CWRK43
 
-🌐 **نسخهٔ زنده:** https://cwrk43.github.io/
+### یازده ابزار کوچک، دقیق و خصوصی — یک خانهٔ رسمی.
 
-[English](README.md)
+[![tools](https://img.shields.io/badge/tools-11-ffb454?style=flat-square&labelColor=0a0f1e)](https://cwrk43.github.io/)
+[![bilingual](https://img.shields.io/badge/EN%2FFA-bilingual_%C2%B7_real_RTL-5ee0c0?style=flat-square&labelColor=0a0f1e)](https://cwrk43.github.io/)
+[![offline](https://img.shields.io/badge/PWA-offline--first-ff7a59?style=flat-square&labelColor=0a0f1e)](https://cwrk43.github.io/)
+[![license](https://img.shields.io/badge/license-MIT-5ee0c0?style=flat-square&labelColor=0a0f1e)](LICENSE)
+
+🌐 **نسخهٔ زنده:** https://cwrk43.github.io/ · [English](README.md)
+
+</div>
+
+<div dir="rtl" lang="fa">
 
 خانه‌ی رسمی یازده ابزار رایگان، دوزبانه (فارسی/انگلیسی) و خصوصی:
 DocShield، PriceMemory، ExpiryGuard، DoseMate، TextMend، OSINT Workbench،
@@ -29,3 +39,5 @@ LinkLens و FileVault و Chess Engine نسخه‌ی گرافیکی رایانه 
 اول آفلاین کار می‌کند.
 
 مجوز MIT.
+
+</div>

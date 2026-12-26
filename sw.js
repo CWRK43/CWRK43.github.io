@@ -1,7 +1,7 @@
 'use strict';
 /* CWRK43 Tools site service worker. Only own caches (prefix
    "cwrk43site-") are ever deleted, so sibling tools keep offline copies. */
-const CACHE = 'cwrk43site-v3';
+const CACHE = 'cwrk43site-v4';
 const SHELL = ['./','index.html','styles.css','app.js','manifest.webmanifest','icon.svg','icon-192.png','icon-512.png','icon-180.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('cwrk43site-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});

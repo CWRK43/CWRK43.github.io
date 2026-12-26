@@ -1,9 +1,17 @@
-# CWRK43 Tools — official website
+<div align="center">
 
+# ✦ CWRK43 Tools
 
-🌐 **Live:** https://cwrk43.github.io/
+### Eleven small, sharp, private tools — one official home.
 
-[فارسی](README.fa.md)
+[![tools](https://img.shields.io/badge/tools-11-ffb454?style=flat-square&labelColor=0a0f1e)](https://cwrk43.github.io/)
+[![bilingual](https://img.shields.io/badge/EN%2FFA-bilingual_%C2%B7_real_RTL-5ee0c0?style=flat-square&labelColor=0a0f1e)](https://cwrk43.github.io/)
+[![offline](https://img.shields.io/badge/PWA-offline--first-ff7a59?style=flat-square&labelColor=0a0f1e)](https://cwrk43.github.io/)
+[![license](https://img.shields.io/badge/license-MIT-5ee0c0?style=flat-square&labelColor=0a0f1e)](LICENSE)
+
+🌐 **Live:** https://cwrk43.github.io/ · [فارسی](README.fa.md)
+
+</div>
 
 The official home of eleven free, bilingual (English/Persian), private tools:
 DocShield, PriceMemory, ExpiryGuard, DoseMate, TextMend, OSINT Workbench,
